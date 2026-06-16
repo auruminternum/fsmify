@@ -9,6 +9,10 @@
     "url": "https://github.com/ycmjason/fsmify.git",
     "directory": "packages/@fsmify/vue"
   },
+  "homepage": "https://github.com/ycmjason/fsmify#readme",
+  "bugs": {
+    "url": "https://github.com/ycmjason/fsmify/issues"
+  },
   "keywords": [
     "state",
     "machine",
